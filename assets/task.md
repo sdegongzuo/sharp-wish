@@ -5,7 +5,7 @@
 - AC1.1 预期行为和验证方法
 - 实际观察与结论
 
-<!-- 首行状态取 draft / ready / working / verifying / blocked / done / cancelled 之一。目标单一时可直接在上面补充适用的 C 和 R。需要多项核验时，改用下表，避免重复。删除说明和不适用的行或章节。 -->
+<!-- 首行状态取 draft / ready / working / verifying / blocked / done / cancelled 之一。目标单一时可直接在上面补充适用的 C 和 R。需要多项核验时，改用下表，避免重复。删除说明和不适用的行或章节。填写粒度参照 example.md。 -->
 
 ## 范围与决策
 
